@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -180,14 +179,7 @@ function Header() {
         </nav>
 
         <a className="nav-brand" href="#home" aria-label="Webdot home">
-          <Image
-            src="/webdot-logo.png"
-            alt="Webdot"
-            width={610}
-            height={207}
-            className="nav-brand-logo"
-            priority
-          />
+          <span className="brand-wordmark">Webdot</span>
         </a>
 
         <div className="nav-group nav-group-right">
@@ -758,13 +750,7 @@ function ContactFooterSection() {
         <footer className="lime-footer">
           <div className="footer-top-grid">
             <div>
-              <Image
-                src="/webdot-logo.png"
-                alt="Webdot"
-                width={610}
-                height={207}
-                style={{ width: "110px", height: "auto", display: "block" }}
-              />
+              <span className="brand-wordmark">Webdot</span>
               <p className="footer-brand-desc">
                 From an idea to an identity. From an identity to an experience.
               </p>

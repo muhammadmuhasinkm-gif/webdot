@@ -217,11 +217,18 @@ body.intro-active {
   padding: 4px 8px;
 }
 
-.nav-brand-logo {
-  height: 22px;
-  width: auto;
-  filter: brightness(0) invert(1);
-  display: block;
+.brand-wordmark {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 800;
+  font-size: 21px;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  color: var(--ink-light);
+}
+
+.lime-footer .brand-wordmark {
+  font-size: 26px;
+  color: var(--ink);
 }
 
 .nav-pill-cta {
