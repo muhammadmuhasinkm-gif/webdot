@@ -823,6 +823,20 @@ function ContactFooterSection() {
   );
 }
 
+const INTRO_COLS = 12;
+const INTRO_ROWS = 8;
+const INTRO_PIXEL_COUNT = INTRO_COLS * INTRO_ROWS;
+
+function getPixelDelayMs(index: number) {
+  const col = index % INTRO_COLS;
+  const row = Math.floor(index / INTRO_COLS);
+  const dx = (col - (INTRO_COLS - 1) / 2) / (INTRO_COLS / 2);
+  const dy = (row - (INTRO_ROWS - 1) / 2) / (INTRO_ROWS / 2);
+  const radial = Math.sqrt(dx * dx + dy * dy);
+  const jitter = ((index * 37 + row * 13) % 11) * 24;
+  return Math.round(radial * 320 + jitter);
+}
+
 function IntroCurtain({ onFinish }: { onFinish: () => void }) {
   const [leaving, setLeaving] = useState(false);
   const shouldReduceMotion = useReducedMotion();
@@ -834,11 +848,11 @@ function IntroCurtain({ onFinish }: { onFinish: () => void }) {
     }
 
     document.body.classList.add("intro-active");
-    const leaveTimer = window.setTimeout(() => setLeaving(true), 220);
+    const leaveTimer = window.setTimeout(() => setLeaving(true), 200);
     const finishTimer = window.setTimeout(() => {
       document.body.classList.remove("intro-active");
       onFinish();
-    }, 1450);
+    }, 1250);
 
     return () => {
       window.clearTimeout(leaveTimer);
@@ -852,9 +866,13 @@ function IntroCurtain({ onFinish }: { onFinish: () => void }) {
       className={`intro-screen${leaving ? " intro-screen-leaving" : ""}`}
       aria-hidden="true"
     >
-      <div className="intro-bar intro-bar-black" />
-      <div className="intro-bar intro-bar-yellow" />
-      <div className="intro-bar intro-bar-white" />
+      {Array.from({ length: INTRO_PIXEL_COUNT }, (_, index) => (
+        <div
+          key={index}
+          className="intro-pixel"
+          style={{ transitionDelay: `${getPixelDelayMs(index)}ms` }}
+        />
+      ))}
     </div>
   );
 }

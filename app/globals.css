@@ -75,13 +75,14 @@ body.intro-active {
   overflow: hidden;
 }
 
-/* 3-Bar Sequential Intro Curtain */
+/* Black Screen Pixel Opening Reveal */
 .intro-screen {
   position: fixed;
   z-index: 80;
   inset: 0;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: repeat(8, 1fr);
   overflow: hidden;
   pointer-events: all;
 }
@@ -90,39 +91,28 @@ body.intro-active {
   pointer-events: none;
 }
 
-.intro-bar {
+.intro-pixel {
   width: 100%;
   height: 100%;
-  transform: translateY(0);
-  transition: transform 720ms cubic-bezier(0.76, 0, 0.24, 1);
-  will-change: transform;
-}
-
-.intro-bar-black {
   background: #000000;
+  transform: scale(1.03);
+  opacity: 1;
+  transition:
+    transform 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 240ms ease;
+  will-change: transform, opacity;
 }
 
-.intro-bar-yellow {
-  background: #eaff00;
+.intro-screen-leaving .intro-pixel {
+  transform: scale(0);
+  opacity: 0;
 }
 
-.intro-bar-white {
-  background: #ffffff;
-}
-
-.intro-screen-leaving .intro-bar-black {
-  transform: translateY(101%);
-  transition-delay: 0ms;
-}
-
-.intro-screen-leaving .intro-bar-yellow {
-  transform: translateY(101%);
-  transition-delay: 240ms;
-}
-
-.intro-screen-leaving .intro-bar-white {
-  transform: translateY(101%);
-  transition-delay: 480ms;
+@media (max-width: 768px) {
+  .intro-screen {
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: repeat(12, 1fr);
+  }
 }
 
 /* Scroll Progress */
