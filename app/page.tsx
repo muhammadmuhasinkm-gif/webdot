@@ -180,9 +180,6 @@ function Header() {
         </nav>
 
         <a className="nav-brand" href="#home" aria-label="Webdot home">
-          <span className="nav-brand-dot">
-            <Asterisk size={14} strokeWidth={2.4} />
-          </span>
           <Image
             src="/webdot-logo.png"
             alt="Webdot"
