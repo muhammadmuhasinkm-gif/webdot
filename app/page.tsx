@@ -26,6 +26,17 @@ const whatsappDisplay = "+91 7034467589";
 const detailedWebsiteUrl = "https://web-dot.vercel.app/";
 const emailAddress = "web.dot.03@gmail.com";
 
+function buildGmailComposeUrl(userEmail = "") {
+  const subject = encodeURIComponent("New Project Inquiry — Web.");
+  const body = encodeURIComponent(
+    `HI web. team,\ni'd like to inquire further about your services!\ncontact: \nemail: ${userEmail}`
+  );
+  const authParam = userEmail ? `&authuser=${encodeURIComponent(userEmail)}` : "";
+  return `https://mail.google.com/mail/?view=cm&fs=1${authParam}&to=${encodeURIComponent(
+    emailAddress
+  )}&su=${subject}&body=${body}`;
+}
+
 const metrics = [
   { value: "03", label: "Core Studio Divisions" },
   { value: "07", label: "Creative Formats" },
@@ -686,14 +697,7 @@ function ContactFooterSection() {
   const handleQuickStart = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     const userEmail = emailInput.trim();
-    const subject = encodeURIComponent("New Project Inquiry — Web.");
-    const body = encodeURIComponent(
-      `HI web. team,\ni'd like to inquire further about your services!\ncontact: \nemail: ${userEmail}`
-    );
-    const gmailComposeUrl = `https://mail.google.com/mail/?view=cm&fs=1&authuser=${encodeURIComponent(
-      userEmail
-    )}&to=${encodeURIComponent(emailAddress)}&su=${subject}&body=${body}`;
-    window.open(gmailComposeUrl, "_blank", "noopener,noreferrer");
+    window.open(buildGmailComposeUrl(userEmail), "_blank", "noopener,noreferrer");
   };
 
   return (
@@ -730,7 +734,12 @@ function ContactFooterSection() {
                   {whatsappDisplay} <ArrowUpRight size={15} />
                 </span>
               </a>
-              <a className="prefooter-contact-row" href={`mailto:${emailAddress}`}>
+              <a
+                className="prefooter-contact-row"
+                href={buildGmailComposeUrl()}
+                target="_blank"
+                rel="noreferrer"
+              >
                 <span style={{ display: "inline-flex", alignItems: "center", gap: "10px" }}>
                   <Mail size={18} color="#eaff00" /> Send an Email
                 </span>
@@ -782,7 +791,9 @@ function ContactFooterSection() {
             <div className="footer-col">
               <h4>Connect</h4>
               <div className="footer-links">
-                <a href={`mailto:${emailAddress}`}>{emailAddress}</a>
+                <a href={buildGmailComposeUrl()} target="_blank" rel="noreferrer">
+                  {emailAddress}
+                </a>
                 <a href={whatsappUrl} target="_blank" rel="noreferrer">
                   {whatsappDisplay}
                 </a>
