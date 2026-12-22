@@ -869,7 +869,30 @@ export default function HomePage() {
     <MotionConfig reducedMotion="user">
       {!introComplete && <IntroCurtain onFinish={completeIntro} />}
       <motion.div className="scroll-progress" style={{ scaleX: scrollYProgress }} />
-      <main className="page-shell" id="top">
+      <main
+        className="page-shell"
+        id="top"
+        onCopy={(event) => {
+          if (
+            !(
+              event.target instanceof HTMLInputElement ||
+              event.target instanceof HTMLTextAreaElement
+            )
+          ) {
+            event.preventDefault();
+          }
+        }}
+        onCut={(event) => {
+          if (
+            !(
+              event.target instanceof HTMLInputElement ||
+              event.target instanceof HTMLTextAreaElement
+            )
+          ) {
+            event.preventDefault();
+          }
+        }}
+      >
         <HeroSection />
         <MetricsBar />
         <AboutSection />
