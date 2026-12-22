@@ -685,13 +685,17 @@ function ContactFooterSection() {
 
   const handleQuickStart = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    const subject = encodeURIComponent("New Project Inquiry — Webdot");
+    const userEmail = emailInput.trim();
+    const subject = encodeURIComponent("New Project Inquiry — Web.");
     const body = encodeURIComponent(
-      emailInput.trim()
-        ? `Hi Webdot team,\n\nI'd love to collaborate on a project. You can reach me at ${emailInput.trim()}.`
-        : "Hi Webdot team,\n\nI'd love to collaborate on a new project."
+      userEmail
+        ? `Hi Web. team,\n\nI'd love to collaborate on a project. You can reach me at ${userEmail}.`
+        : "Hi Web. team,\n\nI'd love to collaborate on a new project."
     );
-    window.location.href = `mailto:${emailAddress}?subject=${subject}&body=${body}`;
+    const gmailComposeUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(
+      emailAddress
+    )}&su=${subject}&body=${body}`;
+    window.open(gmailComposeUrl, "_blank", "noopener,noreferrer");
   };
 
   return (
@@ -707,6 +711,7 @@ function ContactFooterSection() {
               <form className="inline-cta-form" onSubmit={handleQuickStart}>
                 <input
                   type="email"
+                  required
                   placeholder="Enter your email to start..."
                   aria-label="Your email address"
                   value={emailInput}
