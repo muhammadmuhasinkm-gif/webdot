@@ -688,9 +688,7 @@ function ContactFooterSection() {
     const userEmail = emailInput.trim();
     const subject = encodeURIComponent("New Project Inquiry — Web.");
     const body = encodeURIComponent(
-      userEmail
-        ? `Hi Web. team,\n\nI'd love to collaborate on a project. You can reach me at ${userEmail}.`
-        : "Hi Web. team,\n\nI'd love to collaborate on a new project."
+      `HI web. team,\ni'd like to inquire further about your services!\ncontact: \nemail: ${userEmail}`
     );
     const gmailComposeUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(
       emailAddress
