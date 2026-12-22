@@ -690,9 +690,9 @@ function ContactFooterSection() {
     const body = encodeURIComponent(
       `HI web. team,\ni'd like to inquire further about your services!\ncontact: \nemail: ${userEmail}`
     );
-    const gmailComposeUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(
-      emailAddress
-    )}&su=${subject}&body=${body}`;
+    const gmailComposeUrl = `https://mail.google.com/mail/?view=cm&fs=1&authuser=${encodeURIComponent(
+      userEmail
+    )}&to=${encodeURIComponent(emailAddress)}&su=${subject}&body=${body}`;
     window.open(gmailComposeUrl, "_blank", "noopener,noreferrer");
   };
 
