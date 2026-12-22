@@ -179,7 +179,7 @@ function Header() {
         </nav>
 
         <a className="nav-brand" href="#home" aria-label="Webdot home">
-          <span className="brand-wordmark">Webdot</span>
+          <span className="brand-wordmark">Web.</span>
         </a>
 
         <div className="nav-group nav-group-right">
@@ -356,17 +356,17 @@ function AboutSection() {
             <div className="about-card about-card-wide">
               <div className="about-card-visual">
                 <div className="mini-frame-tile">
-                  <Layers size={18} color="#9ef01a" />
+                  <Layers size={18} color="#eaff00" />
                   <strong>01 · Strategy</strong>
                   <span>Building brands and positioning businesses for growth.</span>
                 </div>
                 <div className="mini-frame-tile">
-                  <Palette size={18} color="#9ef01a" />
+                  <Palette size={18} color="#eaff00" />
                   <strong>02 · Identity</strong>
                   <span>Designing visual systems that leave an unmistakable mark.</span>
                 </div>
                 <div className="mini-frame-tile">
-                  <Sparkles size={18} color="#9ef01a" />
+                  <Sparkles size={18} color="#eaff00" />
                   <strong>03 · Digital</strong>
                   <span>Turning everyday moments into interactive experiences.</span>
                 </div>
@@ -721,7 +721,7 @@ function ContactFooterSection() {
             <div className="prefooter-right-card">
               <a className="prefooter-contact-row" href={whatsappUrl} target="_blank" rel="noreferrer">
                 <span style={{ display: "inline-flex", alignItems: "center", gap: "10px" }}>
-                  <MessageCircle size={18} color="#9ef01a" /> Chat on WhatsApp
+                  <MessageCircle size={18} color="#eaff00" /> Chat on WhatsApp
                 </span>
                 <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                   {whatsappDisplay} <ArrowUpRight size={15} />
@@ -729,7 +729,7 @@ function ContactFooterSection() {
               </a>
               <a className="prefooter-contact-row" href={`mailto:${emailAddress}`}>
                 <span style={{ display: "inline-flex", alignItems: "center", gap: "10px" }}>
-                  <Mail size={18} color="#9ef01a" /> Send an Email
+                  <Mail size={18} color="#eaff00" /> Send an Email
                 </span>
                 <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                   {emailAddress} <ArrowUpRight size={15} />
@@ -737,7 +737,7 @@ function ContactFooterSection() {
               </a>
               <a className="prefooter-contact-row" href={detailedWebsiteUrl} target="_blank" rel="noreferrer">
                 <span style={{ display: "inline-flex", alignItems: "center", gap: "10px" }}>
-                  <Globe size={18} color="#9ef01a" /> Detailed Website
+                  <Globe size={18} color="#eaff00" /> Detailed Website
                 </span>
                 <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
                   web-dot.vercel.app <ArrowUpRight size={15} />
@@ -750,7 +750,7 @@ function ContactFooterSection() {
         <footer className="lime-footer">
           <div className="footer-top-grid">
             <div>
-              <span className="brand-wordmark">Webdot</span>
+              <span className="brand-wordmark">Web.</span>
               <p className="footer-brand-desc">
                 From an idea to an identity. From an identity to an experience.
               </p>

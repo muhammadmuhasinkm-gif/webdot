@@ -12,9 +12,9 @@
   --ink-light: #f6f8f5;
   --muted-dark: #5c635c;
   --muted-light: #9aa29a;
-  --lime: #9ef01a;
-  --lime-bright: #b2f73f;
-  --lime-deep: #7ac408;
+  --lime: #eaff00;
+  --lime-bright: #f4ff4d;
+  --lime-deep: #c4d600;
   --border-dark: rgba(255, 255, 255, 0.09);
   --border-light: rgba(15, 18, 15, 0.1);
   --font-display: var(--font-sans), "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
@@ -134,9 +134,9 @@ body.intro-active {
   width: 100%;
   overflow: clip;
   background:
-    radial-gradient(circle at 82% 28%, rgba(158, 240, 26, 0.1), transparent 34%),
-    radial-gradient(circle at 12% 54%, rgba(158, 240, 26, 0.08), transparent 32%),
-    radial-gradient(circle at 75% 78%, rgba(158, 240, 26, 0.09), transparent 34%),
+    radial-gradient(circle at 82% 28%, rgba(234, 255, 0, 0.1), transparent 34%),
+    radial-gradient(circle at 12% 54%, rgba(234, 255, 0, 0.08), transparent 32%),
+    radial-gradient(circle at 75% 78%, rgba(234, 255, 0, 0.09), transparent 34%),
     var(--bg);
 }
 
@@ -164,7 +164,7 @@ body.intro-active {
   position: absolute;
   inset: 0;
   background-image:
-    radial-gradient(circle at 50% 0%, rgba(158, 240, 26, 0.08), transparent 45%),
+    radial-gradient(circle at 50% 0%, rgba(234, 255, 0, 0.08), transparent 45%),
     linear-gradient(rgba(15, 18, 15, 0.025) 1px, transparent 1px),
     linear-gradient(90deg, rgba(15, 18, 15, 0.025) 1px, transparent 1px);
   background-size: 100% 100%, 40px 40px, 40px 40px;
@@ -386,7 +386,7 @@ body.intro-active {
   width: 210px;
   height: 210px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(158, 240, 26, 0.35), transparent 68%);
+  background: radial-gradient(circle, rgba(234, 255, 0, 0.35), transparent 68%);
   pointer-events: none;
 }
 
@@ -429,8 +429,8 @@ body.intro-active {
   gap: 7px;
   padding: 5px 12px;
   border-radius: 9999px;
-  background: rgba(158, 240, 26, 0.14);
-  border: 1px solid rgba(158, 240, 26, 0.35);
+  background: rgba(234, 255, 0, 0.14);
+  border: 1px solid rgba(234, 255, 0, 0.35);
   color: var(--lime);
   font-size: 11px;
   font-weight: 600;
@@ -642,7 +642,7 @@ body.intro-active {
 
 .about-card-wide {
   background:
-    radial-gradient(circle at 80% 25%, rgba(158, 240, 26, 0.16), transparent 55%),
+    radial-gradient(circle at 80% 25%, rgba(234, 255, 0, 0.16), transparent 55%),
     linear-gradient(145deg, #1b1f1b 0%, #111411 100%);
 }
 
@@ -691,7 +691,7 @@ body.intro-active {
 
 .about-card-tall {
   background:
-    radial-gradient(circle at 25% 20%, rgba(158, 240, 26, 0.15), transparent 52%),
+    radial-gradient(circle at 25% 20%, rgba(234, 255, 0, 0.15), transparent 52%),
     #151915;
 }
 
@@ -702,8 +702,8 @@ body.intro-active {
   gap: 8px;
   padding: 7px 14px;
   border-radius: 9999px;
-  background: rgba(158, 240, 26, 0.12);
-  border: 1px solid rgba(158, 240, 26, 0.3);
+  background: rgba(234, 255, 0, 0.12);
+  border: 1px solid rgba(234, 255, 0, 0.3);
   color: var(--lime);
   font-size: 12px;
   font-weight: 600;
@@ -804,7 +804,7 @@ body.intro-active {
 
 .service-pill-btn:hover,
 .service-pill-btn.active {
-  background: rgba(158, 240, 26, 0.12);
+  background: rgba(234, 255, 0, 0.12);
   border-color: var(--lime);
 }
 
@@ -872,7 +872,7 @@ body.intro-active {
   width: 170px;
   height: 170px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(158, 240, 26, 0.24), transparent 70%);
+  background: radial-gradient(circle, rgba(234, 255, 0, 0.24), transparent 70%);
   pointer-events: none;
 }
 
@@ -885,7 +885,7 @@ body.intro-active {
   color: var(--lime);
   padding: 5px 11px;
   border-radius: 9999px;
-  background: rgba(158, 240, 26, 0.12);
+  background: rgba(234, 255, 0, 0.12);
 }
 
 .preview-title {
@@ -1224,7 +1224,7 @@ body.intro-active {
 
 .minisite-panel.active {
   border-color: var(--lime);
-  box-shadow: 0 0 0 4px rgba(158, 240, 26, 0.2);
+  box-shadow: 0 0 0 4px rgba(234, 255, 0, 0.2);
 }
 
 .minisite-top {
@@ -1454,7 +1454,7 @@ body.intro-active {
   color: var(--ink);
   border-radius: 30px;
   padding: 42px 38px 28px;
-  box-shadow: 0 24px 60px rgba(158, 240, 26, 0.16);
+  box-shadow: 0 24px 60px rgba(234, 255, 0, 0.16);
 }
 
 .footer-top-grid {
@@ -1557,12 +1557,12 @@ body.intro-active {
 
 .hero-title .lime-highlight:hover {
   transform: rotate(-1deg) scale(1.03);
-  box-shadow: 0 10px 24px rgba(158, 240, 26, 0.3);
+  box-shadow: 0 10px 24px rgba(234, 255, 0, 0.3);
 }
 
 .hero-studio-card:hover {
   transform: translateY(-4px);
-  border-color: rgba(158, 240, 26, 0.4);
+  border-color: rgba(234, 255, 0, 0.4);
   box-shadow: 0 34px 72px rgba(15, 18, 15, 0.32);
 }
 
@@ -1586,7 +1586,7 @@ body.intro-active {
 
 .metric-item:hover {
   transform: translateY(-3px);
-  background: rgba(158, 240, 26, 0.06);
+  background: rgba(234, 255, 0, 0.06);
 }
 
 .metric-item:hover .metric-value {
@@ -1595,20 +1595,20 @@ body.intro-active {
 
 .about-card:hover {
   transform: translateY(-4px);
-  border-color: rgba(158, 240, 26, 0.35);
+  border-color: rgba(234, 255, 0, 0.35);
   box-shadow: 0 22px 48px rgba(0, 0, 0, 0.32);
 }
 
 .mini-frame-tile:hover {
   transform: translateY(-3px);
-  border-color: rgba(158, 240, 26, 0.45);
+  border-color: rgba(234, 255, 0, 0.45);
   background: rgba(255, 255, 255, 0.07);
 }
 
 .about-lime-banner:hover {
   background: var(--lime-bright);
   transform: translateY(-2px);
-  box-shadow: 0 14px 28px rgba(158, 240, 26, 0.22);
+  box-shadow: 0 14px 28px rgba(234, 255, 0, 0.22);
 }
 
 .about-lime-banner:hover svg {
@@ -1617,7 +1617,7 @@ body.intro-active {
 
 .idea-sketch-badge:hover {
   transform: scale(1.04);
-  background: rgba(158, 240, 26, 0.22);
+  background: rgba(234, 255, 0, 0.22);
 }
 
 .service-pill-btn:hover .service-arrow {
@@ -1627,26 +1627,26 @@ body.intro-active {
 
 .service-preview-card:hover {
   transform: translateY(-3px);
-  border-color: rgba(158, 240, 26, 0.32);
+  border-color: rgba(234, 255, 0, 0.32);
 }
 
 .preview-tag:hover {
   transform: translateY(-2px);
   border-color: var(--lime);
   color: var(--lime);
-  background: rgba(158, 240, 26, 0.1);
+  background: rgba(234, 255, 0, 0.1);
 }
 
 .stack-card-dark:hover {
   transform: translateY(-4px);
-  border-color: rgba(158, 240, 26, 0.38);
+  border-color: rgba(234, 255, 0, 0.38);
   box-shadow: 0 16px 34px rgba(0, 0, 0, 0.28);
 }
 
 .stack-card-lime:hover {
   transform: translateY(-4px);
   background: var(--lime-bright);
-  box-shadow: 0 16px 34px rgba(158, 240, 26, 0.24);
+  box-shadow: 0 16px 34px rgba(234, 255, 0, 0.24);
 }
 
 .statement-text:hover .statement-spark {
@@ -1655,7 +1655,7 @@ body.intro-active {
 
 .creation-white-card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 22px 48px rgba(158, 240, 26, 0.14);
+  box-shadow: 0 22px 48px rgba(234, 255, 0, 0.14);
 }
 
 .creation-white-card:hover .creation-icon-badge {
@@ -1670,18 +1670,18 @@ body.intro-active {
 }
 
 .signature-card:hover {
-  border-color: rgba(158, 240, 26, 0.28);
+  border-color: rgba(234, 255, 0, 0.28);
 }
 
 .poster-panel:hover {
   transform: translateY(-4px) rotate(-1deg);
-  box-shadow: 0 18px 36px rgba(158, 240, 26, 0.22);
+  box-shadow: 0 18px 36px rgba(234, 255, 0, 0.22);
 }
 
 .minisite-panel:hover {
   transform: translateY(-4px);
   border-color: var(--lime);
-  box-shadow: 0 18px 36px rgba(158, 240, 26, 0.18);
+  box-shadow: 0 18px 36px rgba(234, 255, 0, 0.18);
 }
 
 .minisite-btn:hover {
@@ -1692,7 +1692,7 @@ body.intro-active {
 
 .philosophy-card:hover {
   transform: translateY(-4px);
-  border-color: rgba(158, 240, 26, 0.35);
+  border-color: rgba(234, 255, 0, 0.35);
   background: var(--bg-card-hover);
 }
 
@@ -1711,16 +1711,16 @@ body.intro-active {
 .inline-cta-form:hover,
 .inline-cta-form:focus-within {
   border-color: var(--lime);
-  box-shadow: 0 0 0 3px rgba(158, 240, 26, 0.14);
+  box-shadow: 0 0 0 3px rgba(234, 255, 0, 0.14);
 }
 
 .prefooter-right-card:hover {
-  border-color: rgba(158, 240, 26, 0.28);
+  border-color: rgba(234, 255, 0, 0.28);
 }
 
 .prefooter-contact-row:hover {
   border-color: var(--lime);
-  background: rgba(158, 240, 26, 0.08);
+  background: rgba(234, 255, 0, 0.08);
   transform: translateX(4px);
 }
 
